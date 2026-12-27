@@ -1,56 +1,201 @@
-## Delivery pipeline
+
+<h1 align="center">Hi 👋, I'm Hemanth Kumar</h1>
+
+<h3 align="center">
+DevOps Engineer | Cloud Engineer | AWS | Infrastructure Automation
+</h3>
+
+---
+
+## 🚀 About Me
+
+I'm a passionate DevOps and Cloud Engineer with hands-on experience in building, deploying, automating, and managing cloud infrastructure and containerized applications.
+
+I enjoy solving infrastructure challenges, optimizing application performance, automating deployments, and building scalable cloud solutions.
+
+- 💼 Currently working as a DevOps & Cloud Engineer at BYCAI.
+- ☁️ Experienced in AWS cloud infrastructure.
+- 🐳 Deploying applications using Docker and Docker Compose.
+- ⚙️ Building automated CI/CD pipelines.
+- 🤖 Working on AI and GPU-based application deployments.
+- 🌱 Continuously learning Kubernetes, Terraform and DevSecOps.
+- 🎯 Passionate about automation, scalability and reliability.
+- 📍 India.
+
+---
+
+## 🛠️ Technical Skills
+
+### Cloud & Infrastructure
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+### Containers & Orchestration
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+### CI/CD & Version Control
+
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Monitoring & Networking
+
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+
+### Databases & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
+
+### Programming & Scripting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+
+---
+
+## ☁️ AWS Services
+
+- Amazon EC2
+- Amazon VPC
+- Amazon S3
+- Amazon RDS
+- Amazon EFS
+- Amazon ECS & ECR
+- Amazon EKS
+- Application Load Balancer
+- Auto Scaling Groups
+- Amazon CloudFront
+- Amazon Route 53
+- AWS Certificate Manager
+- AWS IAM
+- AWS Systems Manager
+- Amazon CloudWatch
+
+---
+
+## 💼 Professional Experience
+
+### DevOps & Cloud Engineer | BYCAI
+
+**May 2026 – Present**
+
+- Building and managing AWS cloud infrastructure.
+- Deploying containerized applications using Docker.
+- Implementing CI/CD pipelines using GitHub Actions.
+- Configuring load balancing and auto-scaling infrastructure.
+- Managing PostgreSQL, Redis and object storage services.
+- Automating database backups and deployment workflows.
+- Troubleshooting production infrastructure and application issues.
+- Deploying GPU-powered AI applications.
+- Implementing monitoring and observability solutions.
+
+---
+
+## 📂 Featured Projects
+
+### 🎓 AI Acharya ERP
+
+A scalable AI-powered educational ERP platform designed for students, teachers, parents and administrators.
+
+**My Contributions:**
+
+- Designed and managed cloud infrastructure.
+- Configured load balancing and auto-scaling.
+- Deployed FastAPI, React, Celery, Redis and MinIO services.
+- Managed PostgreSQL database migrations.
+- Automated database backups to Amazon S3.
+- Managed containerized deployments and infrastructure troubleshooting.
+
+**Technologies:** AWS, Docker, FastAPI, PostgreSQL, Redis, Celery, Nginx, Supabase, Dokploy.
+
+### 📱 AsliConnect
+
+A social media application supporting video content and real-time communication.
+
+**My Contributions:**
+
+- Implemented automated CI/CD pipelines.
+- Reduced test-environment deployment time from 10 minutes to 2 minutes.
+- Configured Nginx reverse proxy and PM2 process management.
+- Implemented Amazon S3 and CloudFront for media delivery.
+- Configured and verified CDN caching and byte-range video delivery.
+
+**Technologies:** AWS, GitHub Actions, Node.js, React, PM2, Nginx, S3, CloudFront.
+
+### 🤖 AI Crowd Management System
+
+An AI-powered real-time video analytics platform for crowd monitoring and management.
+
+**My Contributions:**
+
+- Deployed AI workloads on AWS GPU instances.
+- Configured Docker with NVIDIA GPU support.
+- Managed CUDA-enabled application environments.
+- Supported real-time camera processing infrastructure.
+- Worked on GPU and CPU infrastructure scaling.
+
+**Technologies:** AWS, NVIDIA GPU, CUDA, Docker, Python, YOLO, RTSP, Kubernetes.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Kubernetes
+- Terraform Infrastructure as Code
+- GitOps and ArgoCD
+- DevSecOps
+- Site Reliability Engineering
+- Cloud Security
+- Advanced Python Automation
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=hemanth7000"><img src="https://www.gitskins.com/api/section/hero?username=hemanth7000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133119694%3Fu%3D0660d9741bc33ce52c2a1935824766ba144d08b4%26v%3D4" alt="hemanth7000 hero visual" /></a>
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 </p>
-
-**Hemanth Kumar Reddy** · Frontend or full-stack engineer
-
-## Operating principles
-
-<pre><code>ROLE        = Frontend or full-stack engineer
-LOCATION    = Hyderabad 
-PUBLIC_REPOS = 14
-COMMUNITY   = 0 followers</code></pre>
-
-Jr DevOps engineer with production experience across AWS, Linux and Docker. Built a CI/CD pipeline, migrated PostgreSQL to Amazon RDS and deployed GPU workloads
-
-## Uptime in motion
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/heatmap?username=hemanth7000&theme=github-dark" alt="hemanth7000 contribution activity" />
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
-
-## Service signals
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=hemanth7000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133119694%3Fu%3D0660d9741bc33ce52c2a1935824766ba144d08b4%26v%3D4" alt="hemanth7000 stats visual" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
-<p><code>5 contributions</code> · <code>1 day streak</code></p>
+---
 
-## Infrastructure shipped
+## 🤝 Connect With Me
 
-- **[Notification-Service-Deployment](https://github.com/Hemanth7000/Notification-Service-Deployment)** — Deploying Notification Service Application using Terraform, GitHub Actions Flow and Docker Compose · ⭐ 0
-- **[Setting-up-Jenkins-Pipeline-for-Nodejs-application](https://github.com/Hemanth7000/Setting-up-Jenkins-Pipeline-for-Nodejs-application)** — CI/CD Pipeline for Node.js App on AWS ECS · ⭐ 0
-- **[MEAN-CRUD-Application-Deployement](https://github.com/Hemanth7000/MEAN-CRUD-Application-Deployement)** — MEAN CRUD Application - Dockerized Deployment with CI/CD (AWS EC2 + Docker + Nginx) · ⭐ 0
-- **[Internship-Web-Page-Development](https://github.com/Hemanth7000/Internship-Web-Page-Development)** — In my Internship, I developed a webpage using HTML,CSS, Bootstrap and JavaScript  · ⭐ 0
-- **[client-project-Go-Paws-Grooming](https://github.com/Hemanth7000/client-project-Go-Paws-Grooming)** — This is my first Client project I developed a website for dog grooming services. If you want grooming services you can consider him · ⭐ 0
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
 
-## Platform toolkit
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME)
 
-<p><code>hemanth7000@github:~$ toolbox --list</code></p>
+---
+
+## 💡 My Philosophy
+
+> Automate what is repetitive. Monitor what is critical.
+> Build systems that are scalable, secure and reliable.
+
+---
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=hemanth7000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133119694%3Fu%3D0660d9741bc33ce52c2a1935824766ba144d08b4%26v%3D4" alt="hemanth7000 stack visual" />
+  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=blue&style=flat" alt="Profile Views"/>
 </p>
 
-## Keep it moving
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=hemanth7000&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F133119694%3Fu%3D0660d9741bc33ce52c2a1935824766ba144d08b4%26v%3D4" alt="hemanth7000 social visual" />
-</p>
-
-<a href="https://github.com/hemanth7000">GitHub</a>
-
-<p align="center"><sub>Hemanth Kumar Reddy · DevOps profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=hemanth7000">GitSkins</a></sub></p>
+<h3 align="center">
+Building reliable infrastructure, one deployment at a time.
+</h3>
